@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Human Resource Management (HRM)</title>
+    <link rel="icon" href="assets/logo.png" type="image/x-icon">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    
+    <nav class="navbar navbar-expand-lg border-bottom border">
+        <div class="container-fluid d-flex align-items-center justify-content-between">
+            <a class="navbar-brand d-flex align-items-center" href="#">
+                <img src="assets/logo.png" alt="GSS Logo" class="logo">
+            </a>
+        <!-- Navbar Toggle for Mobile -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        
+        <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+            <ul class="navbar-nav gap-5">
+                <li class="nav-item dropdown">
+                    <a class="nav-link" href="#" id="educationDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                        Employee Profile Management
+                    </a>
+                </li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link" href="#" id="adminDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                        Attendance Management
+                    </a>
+                </li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link" href="#" id="hrmDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                        Leave Management
+                    </a>
+                </li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" id="accountsDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                        Payroll Management
+                    </a>
+                    <ul class="dropdown-menu" aria-labelledby="adminDropdown">
+                        <li><a class="dropdown-item" href="">Salary Structure Management</a></li>
+                        <li><a class="dropdown-item" href="">Payroll Processing</a></li>
+                        <li><a class="dropdown-item" href="">Bonus & Incentive Management</a></li>
+                        <li><a class="dropdown-item" href="">Payslip Generation</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" id="accountsDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                        Employee Benefits
+                    </a>
+                    <ul class="dropdown-menu" aria-labelledby="adminDropdown">
+                        <li><a class="dropdown-item" href="">Health & Insurance Management</a></li>
+                        <li><a class="dropdown-item" href="">Retirement & Pension Plans</a></li>
+                        <li><a class="dropdown-item" href="">Loan & Advance Salary Management</a></li>
+                        <li><a class="dropdown-item" href="">Reimbursement Handling</a></li>
+                        <li><a class="dropdown-item" href="">Benefits Reports & Analytics</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+                
+        <div class="d-flex align-items-center message-notification-icons">
+            <img src="assets/inbox.png" alt="Message Icon" class="nav-icon mx-2">
+            <img src="assets/notification.png" alt="Notification Icon" class="nav-icon mx-2">
+            <div class="dropdown">
+                <button class="btn btn-light dropdown-toggle" href="#" id="userDropdown" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                    <span class="user-name">
+                        Elina Begum
+                    </span>
+                </button>
+                <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="userDropdown">
+                    <li><a class="dropdown-item dropdown-menu-text" href="#">Profile</a></li>
+                    <li><a class="dropdown-item dropdown-menu-text" href="#">Settings</a></li>
+                    <li><a class="dropdown-item dropdown-menu-text" href="#">Help</a></li>
+                    <li><hr class="dropdown-divider"></li>
+                    <li><a class="dropdown-item dropdown-menu-text" href="#">Logout</a></li>
+                </ul>
+            </div>
+        </div>
+        </div>
+    </nav>
+    
+    <section class="dashboard-section">
+    <div class="container mt-4">
+        <!-- Centered Search Box -->
+        <div class="col-md-12 position-relative search-section">
+            <input type="text" class="form-control shadow-none search-input" placeholder="" id="searchEmployee">
+            <img src="assets/search.png" alt="Search" class="search-icon">
+        </div>
+        <div class="accordion" id="dashboardAccordion">
+            
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button accordion-header-text" type="button" data-bs-toggle="collapse" data-bs-target="#quickOverview">
+                        Quick Overview Panel
+                    </button>
+                </h2>
+                <div id="quickOverview" class="accordion-collapse collapse show" data-bs-parent="#dashboardAccordion">
+                    <div class="accordion-body">
+                        <div class="d-flex flex-wrap justify-content-between flex-lg-nowrap overflow-auto quick-overview-row">
+                            <!-- Total Employees -->
+                            <div class="card info-card">
+                                <div class="card-body d-flex justify-content-between align-items-center">
+                                    <div>
+                                        <h5 class="card-title">Total Employees</h5>
+                                        <p class="card-text">Active: <strong>120</strong> | Leave: <strong>15</strong> | Resigned: <strong>8</strong></p>
+                                    </div>
+                                    <a href="#" class="btn btn-sm btn-outline-primary mt-2">View Details</a>
+                                </div>
+                            </div>
+                            <!-- New Employees This Month -->
+                            <div class="card info-card">
+                                <div class="card-body d-flex justify-content-between align-items-center">
+                                    <div>
+                                        <h5 class="card-title">New Employees This Month</h5>
+                                        <p class="card-text"><strong>6</strong> <span class="trend-up">↑ 20%</span></p>
+                                    </div>
+                                    <a href="#" class="btn btn-sm btn-outline-primary mt-2">View Details</a>
+                                </div>
+                            </div>
+                            <!-- Attendance Compliance -->
+                            <div class="card info-card">
+                                <div class="card-body d-flex justify-content-between align-items-center">
+                                    <div>
+                                        <h5 class="card-title">Attendance Compliance</h5>
+                                        <p class="card-text">Present: <strong>85%</strong> | Late: <strong>10%</strong> | Absent: <strong>5%</strong></p>
+                                    </div>
+                                    <a href="#" class="btn btn-sm btn-outline-primary mt-2">View Details</a>
+                                </div>
+                            </div>
+                            <!-- Pending HR Approvals -->
+                            <div class="card info-card">
+                                <div class="card-body d-flex justify-content-between align-items-center">
+                                    <div>
+                                        <h5 class="card-title">Pending HR Approvals</h5>
+                                        <p class="card-text">Leave: <strong>4</strong> | Promotions: <strong>2</strong> | Payroll: <strong>3</strong></p>
+                                    </div>
+                                    <a href="#" class="btn btn-sm btn-outline-primary mt-2">View Details</a>
+                                </div>
+                            </div>
+                            <!-- Payroll Summary -->
+                            <div class="card info-card">
+                                <div class="card-body d-flex justify-content-between align-items-center">
+                                    <div>
+                                        <h5 class="card-title">Payroll Summary</h5>
+                                        <p class="card-text">Processed: <strong>98</strong> | Pending: <strong>7</strong></p>
+                                    </div>
+                                    <a href="#" class="btn btn-sm btn-outline-primary mt-2">View Details</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button class="accordion-button collapsed accordion-header-text" type="button" data-bs-toggle="collapse" data-bs-target="#liveDataReports">
+                    Live Data & Reports
+                  </button>
+                </h2>
+                <div id="liveDataReports" class="accordion-collapse collapse" data-bs-parent="#dashboardAccordion">
+                    <div class="accordion-body">
+                        
+                            <div class="chart-scroll-row d-flex gap-3 overflow-auto">
+                          
+                              <!-- Employee Distribution -->
+                              <div class="card shadow-sm chart-card">
+                                <div class="card-header bg-primary text-white">Employee Distribution</div>
+                                <div class="card-body">
+                                  <div class="chart-wrapper">
+                                    <canvas id="employeeDistributionChart"></canvas>
+                                  </div>
+                                </div>
+                              </div>
+                          
+                              <!-- Leave Summary -->
+                              <div class="card shadow-sm chart-card">
+                                <div class="card-header bg-success text-white">Leave Summary</div>
+                                <div class="card-body">
+                                  <div class="chart-wrapper">
+                                    <canvas id="leaveSummaryChart"></canvas>
+                                  </div>
+                                </div>
+                              </div>
+                          
+                              <!-- Payroll Insights -->
+                              <div class="card shadow-sm chart-card">
+                                <div class="card-header bg-info text-white">Payroll Insights</div>
+                                <div class="card-body">
+                                  <div class="chart-wrapper">
+                                    <canvas id="payrollChart"></canvas>
+                                  </div>
+                                </div>
+                              </div>
+                          
+                              <!-- Geo-Fencing Compliance Table -->
+                              <div class="card shadow-sm chart-card">
+                                <div class="card-header bg-warning text-dark">Geo-Fencing Compliance</div>
+                                <div class="card-body">
+                                  <table class="table table-sm table-bordered text-center mb-0">
+                                    <thead class="table-light">
+                                      <tr>
+                                        <th>Region</th>
+                                        <th>Valid</th>
+                                        <th>Invalid</th>
+                                      </tr>
+                                    </thead>
+                                    <tbody>
+                                      <tr><td>Dhaka</td><td>125</td><td>5</td></tr>
+                                      <tr><td>Chattogram</td><td>98</td><td>2</td></tr>
+                                      <tr><td>Khulna</td><td>84</td><td>8</td></tr>
+                                      <tr><td>Rajshahi</td><td>76</td><td>4</td></tr>
+                                      <tr><td>Barisal</td><td>45</td><td>1</td></tr>
+                                    </tbody>
+                                  </table>
+                                </div>
+                              </div>
+                          
+                            </div>
+                          </div>
+                          
+                          
+                      
+                </div>
+              </div>
+              
+
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed accordion-header-text" type="button" data-bs-toggle="collapse" data-bs-target="#schoolSupervision">
+                        School & Program Supervision
+                    </button>
+                </h2>
+                <div id="schoolSupervision" class="accordion-collapse collapse" data-bs-parent="#dashboardAccordion">
+                    <div class="accordion-body">👨‍🏫 Teacher Attendance Tracking | 🎓 Professional Development & Training Records | 🎓 Contract Expiry & Pending Renewals | 🎓 Disciplinary Cases & HR Interventions</div>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed accordion-header-text" type="button" data-bs-toggle="collapse" data-bs-target="#approvalAuthorization">
+                        Approval & Authorization
+                    </button>
+                </h2>
+                <div id="approvalAuthorization" class="accordion-collapse collapse show" data-bs-parent="#dashboardAccordion">
+                    <div class="accordion-body">
+                      <div class="table-responsive">
+                        <table class="table table-bordered table-hover table-striped table-responsive-md align-middle text-center approval-table shadow-sm rounded">
+                          <thead class="table-light">
+                            <tr>
+                              <th>Request Type</th>
+                              <th>Employee Name</th>
+                              <th>Department</th>
+                              <th>Date</th>
+                              <th>Status</th>
+                              <th>Actions</th>
+                            </tr>
+                          </thead>
+                          <tbody>
+                            <tr>
+                              <td>Leave Request</td>
+                              <td>Md. Shoebul Karim</td>
+                              <td>Central Secretariat</td>
+                              <td>2025-03-20</td>
+                              <td><span class="badge bg-warning text-dark">Pending</span></td>
+                              <td>
+                                <button class="btn btn-outline-success btn-sm me-2">Approve</button>
+                                <button class="btn btn-outline-danger btn-sm">Reject</button>
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>Promotion</td>
+                              <td>Sanjida Akhter</td>
+                              <td>HR</td>
+                              <td>2025-03-19</td>
+                              <td><span class="badge bg-warning text-dark">Pending</span></td>
+                              <td>
+                                <button class="btn btn-outline-success btn-sm me-2">Approve</button>
+                                <button class="btn btn-outline-danger btn-sm">Reject</button>
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>Payroll Adjustment</td>
+                              <td>Md. Faisal Hossain</td>
+                              <td>Accounts</td>
+                              <td>2025-03-18</td>
+                              <td><span class="badge bg-warning text-dark">Pending</span></td>
+                              <td>
+                                <button class="btn btn-outline-success btn-sm me-2">Approve</button>
+                                <button class="btn btn-outline-danger btn-sm">Reject</button>
+                            </tr>
+                            <tr>
+                              <td>Transfer</td>
+                              <td>Md. Farid Ahmed</td>
+                              <td>Education</td>
+                              <td>2025-03-17</td>
+                              <td><span class="badge bg-warning text-dark">Pending</span></td>
+                              <td>
+                                <button class="btn btn-outline-success btn-sm me-2">Approve</button>
+                                <button class="btn btn-outline-danger btn-sm">Reject</button>
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>Hiring Approval</td>
+                              <td>Vacant Position</td>
+                              <td>Education</td>
+                              <td>2025-03-15</td>
+                              <td><span class="badge bg-warning text-dark">Pending</span></td>
+                              <td>
+                                <button class="btn btn-outline-success btn-sm me-2">Approve</button>
+                                <button class="btn btn-outline-danger btn-sm">Reject</button>
+                              </td>
+                            </tr>
+                          </tbody>
+                        </table>
+                      </div>
+                    </div>
+                  </div>
+            </div>
+
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button class="accordion-button collapsed accordion-header-text" type="button" data-bs-toggle="collapse" data-bs-target="#communicationPanel">
+                    Communication Panel
+                  </button>
+                </h2>
+                <div id="communicationPanel" class="accordion-collapse collapse" data-bs-parent="#dashboardAccordion">
+                  <div class="accordion-body">
+                    <div class="communication-inner-container">
+                      
+              
+                      <!-- HR Announcements -->
+                      <div class="card mb-3 border-info">
+                        <div class="card-header bg-info text-white" data-bs-toggle="collapse" data-bs-target="#notif1" role="button">
+                          HR Announcements
+                        </div>
+                        <div id="notif1" class="collapse show">
+                          <div class="card-body">
+                            <ul class="list-unstyled mb-0">
+                              <li>
+                                📢 HR Review meeting scheduled for 27th March at 2 PM.<br>
+                                <small class="text-muted">Posted on: 23 Mar 2025, 10:15 AM</small>
+                              </li>
+                              <li>
+                                📌 New ID card format will be implemented from April.<br>
+                                <small class="text-muted">Posted on: 22 Mar 2025, 9:40 AM</small>
+                              </li>
+                              <li>
+                                📎 Submit March attendance reports by 28th March.<br>
+                                <small class="text-muted">Posted on: 21 Mar 2025, 4:00 PM</small>
+                              </li>
+                            </ul>
+                          </div>
+                        </div>
+                      </div>
+                    <!-- Attendance Notifications -->
+                        <div class="card mb-3 border-success">
+                            <div class="card-header bg-success text-white" data-bs-toggle="collapse" data-bs-target="#notif5" role="button">
+                            Attendance Notifications
+                            </div>
+                            <div id="notif5" class="collapse">
+                            <div class="card-body">
+                                <ul class="list-unstyled mb-0">
+                                <li>
+                                    ⏰ 12 employees flagged for 3+ late arrivals this month.<br>
+                                    <small class="text-muted">Posted on: 23 Mar 2025, 8:30 AM</small>
+                                </li>
+                                <li>
+                                    📊 Departmental attendance report due by 25th March.<br>
+                                    <small class="text-muted">Posted on: 22 Mar 2025, 2:00 PM</small>
+                                </li>
+                                <li>
+                                    🚫 Unauthorized leave alerts sent to Admin & HR heads.<br>
+                                    <small class="text-muted">Posted on: 21 Mar 2025, 5:10 PM</small>
+                                </li>
+                                <li>
+                                    🔄 Attendance sync completed successfully (last 7 days).<br>
+                                    <small class="text-muted">Posted on: 20 Mar 2025, 6:45 PM</small>
+                                </li>
+                                </ul>
+                            </div>
+                            </div>
+                        </div>
+                      <!-- Upcoming Training Programs -->
+                      <div class="card mb-3 border-warning">
+                        <div class="card-header bg-warning text-dark" data-bs-toggle="collapse" data-bs-target="#notif2" role="button">
+                          Upcoming Training Programs
+                        </div>
+                        <div id="notif2" class="collapse">
+                          <div class="card-body">
+                            <ul class="list-unstyled mb-0">
+                              <li>
+                                📚 Leadership workshop on 3rd April (Regional Managers).<br>
+                                <small class="text-muted">Posted on: 23 Mar 2025, 11:30 AM</small>
+                              </li>
+                              <li>
+                                🧰 IT Security Training – 29th March, 11 AM.<br>
+                                <small class="text-muted">Posted on: 22 Mar 2025, 3:00 PM</small>
+                              </li>
+                              <li>
+                                💬 Communication Skills session – April 5, 3 PM.<br>
+                                <small class="text-muted">Posted on: 21 Mar 2025, 12:45 PM</small>
+                              </li>
+                            </ul>
+                          </div>
+                        </div>
+                      </div>
+              
+                      <!-- Payroll Alerts -->
+                      <div class="card mb-3 border-danger">
+                        <div class="card-header bg-danger text-white" data-bs-toggle="collapse" data-bs-target="#notif3" role="button">
+                          Payroll Alerts
+                        </div>
+                        <div id="notif3" class="collapse">
+                          <div class="card-body">
+                            <ul class="list-unstyled mb-0">
+                              <li>
+                                ⚠️ Salary processing delayed for Khulna office.<br>
+                                <small class="text-muted">Posted on: 23 Mar 2025, 9:10 AM</small>
+                              </li>
+                              <li>
+                                📝 Payslip preview deadline: 25th March.<br>
+                                <small class="text-muted">Posted on: 22 Mar 2025, 2:15 PM</small>
+                              </li>
+                              <li>
+                                📂 Bank file verification by 24th March.<br>
+                                <small class="text-muted">Posted on: 21 Mar 2025, 5:00 PM</small>
+                              </li>
+                            </ul>
+                          </div>
+                        </div>
+                      </div>
+              
+                      <!-- HR Policy Updates -->
+                      <div class="card mb-3 border-secondary">
+                        <div class="card-header bg-secondary text-white" data-bs-toggle="collapse" data-bs-target="#notif4" role="button">
+                          HR Policy Updates
+                        </div>
+                        <div id="notif4" class="collapse">
+                          <div class="card-body">
+                            <ul class="list-unstyled mb-0">
+                              <li>
+                                📖 Updated leave policy effective from 1st April.<br>
+                                <small class="text-muted">Posted on: 20 Mar 2025, 4:45 PM</small>
+                              </li>
+                              <li>
+                                📘 New work-from-home guidelines approved.<br>
+                                <small class="text-muted">Posted on: 19 Mar 2025, 10:00 AM</small>
+                              </li>
+                              <li>
+                                🔍 Confidentiality clause expanded in Code of Conduct.<br>
+                                <small class="text-muted">Posted on: 18 Mar 2025, 3:30 PM</small>
+                              </li>
+                            </ul>
+                          </div>
+                        </div>
+                      </div>
+              
+                    </div> <!-- end communication-inner-container -->
+                  </div>
+                </div>
+              </div>
+              
+              
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed accordion-header-text" type="button" data-bs-toggle="collapse" data-bs-target="#calendarMeetings">
+                        Calendar & Meetings
+                    </button>
+                </h2>
+                <div id="calendarMeetings" class="accordion-collapse collapse" data-bs-parent="#dashboardAccordion">
+                    <div class="accordion-body">📅 Upcoming Performance Appraisals | 🎓 HR Meetings | 🏆 Policy Review & Compliance Check Meetings | 🏆 Teacher Recruitment & Interview Dates</div>
+                </div>
+            </div>
+        </div>
+    </div>
+    </section>
+    <section class="sticky-footer">
+    <div class="container-fluid d-flex justify-content-between align-items-center">
+        <!-- Left corner icons -->
+        <div class="footer-left">
+            <div class="bottom-left-icons">
+                <a href="#" class="icon-btn" data-tooltip="Submit a Requisition">
+                    <img src="assets/requisition.png" alt="Requisition Management">
+                </a>
+                <a href="#" class="icon-btn" data-tooltip="My Leave Records">
+                    <img src="assets/leave.png" alt="Leave Management">
+                </a>
+                <a href="#" class="icon-btn" data-tooltip="My Attendance Records">
+                    <img src="assets/attendance.png" alt="Attendance Management">
+                </a>
+                <a href="#" class="icon-btn" data-tooltip="My Payslip History">
+                    <img src="assets/payroll.png" alt="Pay Slip">
+                </a>
+            </div>
+        </div>
+        <!-- Right corner chatbox -->
+        <div class="chatbox">
+            <img src="assets/chatbox.png" alt="Chatbox" class="chatbox-icon">
+        </div>
+    </div>
+    </section>
+    
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="charts.js"></script>
+
+</body>
+</html>

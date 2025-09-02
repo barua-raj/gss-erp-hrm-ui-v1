@@ -1,0 +1,319 @@
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0; 
+}
+
+/* Nav bar */
+.navbar .logo {
+    height: 30px;
+}
+.navbar .home-icon {
+    width: 25px; /* Adjust size of the home icon */
+    height: 25px;
+    object-fit: cover;
+    margin-left: 50px; /* Gap between logo and home icon */
+}
+.nav-icon {
+    width: 35px;
+    height: 35px;
+}
+.navbar .back-icon {
+    width: 25px; /* Adjust size of the home icon */
+    height: 25px;
+    object-fit: cover;
+    margin-left: 25px; /* Gap between home and back icon */
+}
+
+.nav-item {
+    position: relative;
+    white-space: nowrap; /* Prevent text wrapping */
+    color: #000000;
+    left: 50px;
+    display: inline-block;
+    cursor: pointer;
+}
+.nav-item img {
+    width: 45px; /* Adjust width as needed */
+    height: 45px; /* Adjust height as needed */
+    object-fit: cover; /* Ensures consistent icon size */
+}
+.nav-item a {
+    display: flex; /* Ensures proper alignment */
+    align-items: center;
+    justify-content: center;
+}
+.user-name {
+    font-size: 15px;
+}
+/* Text styles */
+.nav-item {
+    display: inline-flex;
+    flex-direction: column; /* Stack the icon and text vertically */
+    align-items: center; /* Center align the text below the icon */
+    text-align: center;
+}
+.nav-item .menu-text {
+    position: absolute;
+    top: 100%; /* Position above the icon */
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 5px 10px;
+    background-color: #cccccc; /* Background for text */
+    color: #5c85d6; /* Text color */
+    border-radius: 5px;
+    font-size: 14px;
+    white-space: nowrap;
+    opacity: 0; /* Initially hidden */
+    visibility: hidden;
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+}
+
+/* Show text on hover */
+.nav-item:hover .menu-text {
+    opacity: 1;
+    visibility: visible;
+}
+
+/* Organogram Cards */
+
+.content-container {
+    max-width: 1366px;
+    margin: 0 auto;
+    padding: 20px;
+    padding: 20px;
+    display: flex; /* Use flexbox for horizontal alignment */
+    align-items: flex-start;
+    gap: 20px; /* Add space between the image and other elements */
+}
+
+.content-container {
+    max-width: 1366px;
+    margin: 0 auto;
+    padding: 20px;
+    display: flex; /* Horizontal alignment */
+    gap: 20px; /* Space between sections */
+    align-items: flex-start;
+    flex-wrap: wrap; /* Ensure wrapping on smaller screens */
+}
+
+.search-input {
+    padding-right: 40px; /* Space for the icon */
+    position: relative; /* Required for positioning the icon */
+    border: 1px solid #999999;
+}
+.search-icon {
+    position: absolute;
+    right: 20px; /* Distance from the right edge of the input */
+    top: 50%; /* Vertically center */
+    transform: translateY(-50%);
+    height: 20px; /* Adjust icon size */
+    pointer-events: none; /* Ensure the icon doesn't block clicks */
+}
+        /* Links Section */
+    /* Links Section */
+    .links-section {
+        flex: 0 0 auto;
+        text-align: right;
+    }
+
+
+.add-new-employee{
+    background-color: #5c85d6;
+    padding: 5px 7px 5px 7px;
+    color: #ffffff;
+    font-size: .80rem;
+}
+.add-new-employee:hover {
+    border: 1px solid #0814bf;
+}
+
+.add-new-employee a {
+    color: inherit; /* Inherits the color from the parent element */
+    text-decoration: none; /* Removes the underline */
+}
+
+.add-new-employee a:hover {
+    color: inherit; /* Ensures hover color matches the parent */
+    text-decoration: none; /* Keeps underline removed on hover */
+}
+
+    @media (max-width: 768px) {
+        .search-box {
+            width: 100%; /* Full width on smaller screens */
+        }
+
+        .links-section {
+            text-align: center;
+            margin-top: 10px;
+        }
+
+        .list-inline-item {
+            display: block; /* Stack links vertically on smaller screens */
+            margin-bottom: 5px;
+        }
+    }
+    /* Organogram Image Section */
+    .organogram-image-container {
+        position: relative;
+        flex: 0 0 45%; /* Slightly larger container for emphasis */
+        max-width: 550px; /* Prevents the image from being too large */
+        margin: 0 auto;
+        border-radius: 20px; /* Rounded corners */
+        overflow: hidden;
+        background: rgba(255, 255, 255, 0.1); /* Transparent background */
+        backdrop-filter: blur(10px); /* Frosted glass effect */
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2), 0 0 15px rgba(79, 172, 254, 0.5); /* Dynamic shadow */
+        padding: 15px; /* Space for framing the image */
+    }
+
+    /* Organogram Image */
+    .organogram-image-container img {
+        width: 100%;
+        height: auto;
+        border-radius: 15px; /* Smooth rounded corners for the image */
+        transition: transform 0.3s ease, box-shadow 0.3s ease; /* Hover animation */
+    }
+
+    .organogram-image-container:hover img {
+        transform: scale(1.07); /* Slight zoom effect */
+        box-shadow: 0 20px 30px rgba(0, 0, 0, 0.3); /* Enhanced shadow */
+    }
+
+    /* Decorative Shapes */
+    .organogram-image-container:before {
+        content: "";
+        position: absolute;
+        top: -20px;
+        left: -30px;
+        width: 200px;
+        height: 200px;
+        background: linear-gradient(135deg, #4facfe, #00f2fe); /* Vibrant gradient shape */
+        opacity: 0.5; /* Subtle design element */
+        border-radius: 50%; /* Circular shape */
+        z-index: -1; /* Behind the image */
+    }
+
+    .organogram-image-container:after {
+        content: "";
+        position: absolute;
+        bottom: -25px;
+        right: -40px;
+        width: 150px;
+        height: 150px;
+        background: linear-gradient(135deg, #ff9a9e, #fad0c4); /* Secondary gradient shape */
+        opacity: 0.5;
+        border-radius: 50%;
+        z-index: -1;
+    }
+
+    /* Right Side Content */
+    .content-right {
+        flex: 1; /* Takes remaining space */
+        margin-top: -10px;
+    }
+
+    /* Information Cards */
+.info-cards {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr); /* Two cards per row */
+        gap: 20px; /* Space between cards */
+        margin-top: 60px;
+        margin-left: 15px;
+    
+    }
+
+    /* Card Body Design */
+    .elegant-card {
+        background: #ffffff; /* Clean white background */
+        border: 1px solid #e0e0e0; /* Subtle border */
+        border-radius: 20px; /* Smooth corners */
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+        transition: transform 0.4s ease, box-shadow 0.4s ease; /* Smooth hover effect */
+        padding: 15px 10px 15px 10px;
+        background: linear-gradient(to bottom, #f4f4f9, #ddddee);
+    }
+
+    .elegant-card:hover {
+        transform: translateY(-5px); /* Gentle lift on hover */
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2); /* Deeper shadow on hover */
+    }
+
+    /* Card Title */
+    .elegant-card .card-title {
+        font-weight: bold;
+        color: #343a40; /* Classy dark gray */
+        margin-bottom: 20px;
+    }
+
+    /* Card Text */
+    .elegant-card .card-text {
+        color: #495057; /* Medium gray for text */
+        margin-bottom: 20px;
+    }
+
+    /* Highlighted Numbers */
+    .elegant-card .card-text strong {
+        color: #007bff; /* Classic blue for highlights */
+    }
+
+    /* Muted Text */
+    .elegant-card .text-muted {
+        color: #6c757d; /* Subtle muted gray */
+    }
+
+    @media (max-width: 768px) {
+        .info-cards {
+            grid-template-columns: 1fr; /* Stack cards vertically on smaller screens */
+        }
+    }
+
+
+
+
+/* Chatbox Container */
+.chatbox-container {
+    position: fixed;
+    bottom: 10px;
+    right: 10px;
+    z-index: 1000;
+}
+/* Chat Icon */
+.chat-icon {
+    width: 35px;
+    height: 35px;
+    background-color: #ffffff; /* Blue background */
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+.chat-icon img {
+    width: 35px;
+    height: 35px;
+}
+/* Chatbox */
+.chatbox {
+    display: none; /* Hidden by default */
+    position: absolute;
+    bottom: 70px; /* Space above the chat icon */
+    right: 0;
+    width: 250px;
+    height: 300px;
+    background-color: #ffffff;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    padding: 10px;
+}
+/* Chat Input */
+.chat-input {
+    width: 100%;
+    height: calc(100% - 10px); /* Fit within the chatbox */
+    border: none;
+    outline: none;
+    resize: none; /* Prevent resizing */
+}

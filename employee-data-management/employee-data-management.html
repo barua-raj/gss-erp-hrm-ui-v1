@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Data Management</title>
+    <link rel="icon" type="image/x-icon" href="../assets/logo.png">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha3/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <link rel="stylesheet" href="emplyoee-data-management.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-light bg-light border-bottom">
+            <div class="container-fluid">
+                <a href="../index.html" class="navbar-brand d-flex align-items-center" target="_blank">
+                    <img src="../assets/logo.png" alt="Organization Logo" class="logo">
+                    <img src="../assets/icons/home.png" alt="Home Icon" class="home-icon">
+                    <img src="../assets/icons/back-2.png" alt="Back Icon" class="back-icon" onclick="history.back();">
+                </a>
+                
+                <div class="" id="navbarNav">
+                    <ul class="navbar-nav ms-auto gap-5">
+                        <li class="nav-item">
+                            <a href="employee-data-management.html" target="_blank" class="nav-link">
+                                <img src="../assets/icons/management.gif" alt="Employee Data" class="img-fluid">
+                                <span class="menu-text">Employee Data Management</span>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="time-and-attendance.html" target="_blank" class="nav-link">
+                                <img src="../assets/icons/time-attendance.gif" alt="Attendance" class="img-fluid">
+                                <span class="menu-text">Time and Attendance</span>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="leave-management.html" target="_blank" class="nav-link">
+                                <img src="../assets/icons/leave.gif" alt="Leave Management" class="img-fluid">
+                                <span class="menu-text">Leave Management</span>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="payroll-management.html" target="_blank" class="nav-link">
+                                <img src="../assets/icons/payroll.gif" alt="Payroll" class="img-fluid">
+                                <span class="menu-text">Payroll Management</span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="d-flex align-items-center">
+                    <img src="../assets/icons/message.gif" alt="Inbox" class="nav-icon mx-2">
+                    <img src="../assets/icons/notification.gif" alt="Notifications" class="nav-icon mx-2">
+                    <div class="dropdown">
+                        <button class="btn btn-light dropdown-toggle" type="button" id="userDropdown" data-bs-toggle="dropdown" aria-expanded="false">
+                            <span class="user-name">Elina Begum</span>
+                        </button>
+                        <ul class="dropdown-menu" aria-labelledby="userDropdown">
+                            <li><a class="dropdown-item" href="#">Profile</a></li>
+                            <li><a class="dropdown-item" href="#">Settings</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="#">Logout</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+    
+    <!-- Organogram Section -->
+    <div class="content-container">
+    <!-- Search Box -->
+    <div class="container-fluid mb-2 mt-2">
+        <div class="row">
+            <div class="d-flex justify-content-between align-items-start">
+                <!-- Centered Search Box -->
+                <div class="col-md-6 position-relative">
+                    <input type="text" class="form-control shadow-none search-input" placeholder="" id="searchEmployee">
+                    <img src="../assets/icons/search.png" alt="Search" class="search-icon">
+                </div>
+
+                <!-- Clickable Links on the Right -->
+                <div class="links-section text-end">
+            
+            <button class="btn add-new-employee" id="addEmployeeBtn">
+                <a href="employee-details/employee-details.html" class="text-decoration-none" target="_blank">Employee Details</a>
+            </button>
+            <button class="btn add-new-employee" id="addEmployeeBtn">
+                <a href="add-new-employee/add-new-employee.html" class="text-decoration-none" target="_blank">Add New Employee</a>
+            </button>
+            <button class="btn add-new-employee" id="addEmployeeBtn">
+                <a href="../employee-details/employee-details.html" class="text-decoration-none" target="_blank">Employee Reports</a>
+            </button>
+            
+        </div>
+            </div>
+        </div>
+    </div>
+    <div class="container-fluid">
+        <div class="row">
+    <!-- Organogram Image Section -->
+    <div class="organogram-image-container">
+        <img src="../assets/organogram.png" alt="Organogram">
+    </div>
+
+    <!-- Right Side Content -->
+    <div class="content-right">
+    <!---<h3 class="text-center">Employee Overview</h3>--->
+    <div class="info-cards">
+        <!-- Card 1: Total Employee -->
+        <div class="card elegant-card">
+            <div class="card-body text-center">
+                <h5 class="card-title">Total Employee</h5>
+                <p class="card-text"><strong>200</strong></p>
+                <small class="text-muted">Last Updated: Jan 07, 2025</small>
+            </div>
+        </div>
+
+        <!-- Card 2: Total Teachers -->
+        <div class="card elegant-card">
+            <div class="card-body text-center">
+                <h5 class="card-title">Employees by Region</h5>
+                <p class="card-text">
+                    Dhaka: <strong>35</strong>,
+                    Khulna: <strong>70</strong>,
+                    Nilphamari: <strong>50</strong>
+                </p>
+                <small class="text-muted">Based on current data</small>
+            </div>
+        </div>
+
+        <!-- Card 3: Employees by Region -->
+        <div class="card elegant-card">
+            <div class="card-body text-center">
+                <h5 class="card-title">Employees by Type</h5>
+                <p class="card-text">
+                    Managers: <strong>5</strong>,
+                    Teachers: <strong>120</strong>,
+                    Support Staff: <strong>30</strong>
+                </p>
+                <small class="text-muted">Based on current data</small>
+            </div>
+        </div>
+
+        <!-- Card 4: Employee Gender Ratio -->
+        <div class="card elegant-card">
+            <div class="card-body text-center">
+                <h5 class="card-title">Employee Gender Ratio</h5>
+                <p class="card-text">
+                    Male: <strong>60%</strong>, 
+                    Female: <strong>40%</strong>
+                </p>
+                <small class="text-muted">Updated Quarterly</small>
+            </div>
+        </div>
+    </div>
+</div>
+        </div>
+        </div>
+</div>
+    <div class="chatbox-container">
+        <div class="chat-icon" id="chatIcon">
+            <img src="../assets/icons/chat.gif" alt="Chat Icon">
+        </div>
+        <div class="chatbox" id="chatbox">
+            <textarea class="form-control chat-input" placeholder="Type a message..."></textarea>
+        </div>
+    </div>
+
+
+    
+    
+    <!-- End of Navbar -->
+
+    <!-- Placeholder for future content -->
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/fullcalendar@5.11.0/main.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</body>
+</html>

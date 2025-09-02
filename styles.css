@@ -1,0 +1,492 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+/* Gradient Animation */
+@keyframes modernGradient {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+/* navbar section starts */
+.navbar {
+    background-color: #66b3ff;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Slight shadow for depth */
+    color: #ffffff; /* Ensure text is readable */
+}
+/* Ensure the menu is centered */
+.navbar-nav {
+    display: flex;
+    justify-content: center; /* Center the list */
+    width: 100%; /* Ensure full width */
+}
+
+/* Move the entire navbar menu slightly to the right */
+/* Adjust for better spacing */
+.navbar-nav .nav-item {
+    text-align: center;
+}
+/* Increase font size and change color of navbar menu items */
+.navbar-nav .nav-item .nav-link {
+    font-size: 17px; /* Adjust font size */
+    font-weight: bold; /* Make text bold for better visibility */
+    color: #ffffff !important; /* Change color (dark blue shade) */
+    transition: color 0.3s ease-in-out; /* Smooth transition effect */
+}
+
+/* Change color on hover */
+.navbar-nav .nav-item .nav-link:hover {
+    color: #8888c3 !important; /* Change color to orange on hover */
+}
+.message-notification-icons img {
+    background: transparent; /* Remove parent-imposed background */
+    border: none; /* Ensure no border */
+    padding: 0; /* Remove any padding */
+    box-shadow: none; /* Remove shadow */
+    border-radius: 50%;
+}
+.logo {
+    width: 40px;
+    height: auto;
+}
+.custom-navbar-text {
+    white-space: nowrap; /* Prevent text wrapping */
+    margin-left: 13.5%;
+    font-size: 1.5rem;
+    color: #5353c6; /* Bright white for maximum contrast */
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.2); /* Optional for depth */
+}
+.nav-icon {
+    width: 35px; /* Adjust size as needed */
+    height: auto; /* Maintain aspect ratio */
+}
+.user-name {
+    font-size: 1rem;
+    color: #800080;
+    font-weight: bold;
+}
+/* Text styles */
+.nav-item {
+    display: inline-flex;
+    flex-direction: column; /* Stack the icon and text vertically */
+    align-items: center; /* Center align the text below the icon */
+    text-align: center;
+}
+.nav-item .menu-text {
+    font-size: 18px;
+    font-weight: 600;
+    color: #4d4d4d;
+}
+/* Show text on hover */
+.nav-item:hover .menu-text {
+    opacity: 1;
+    visibility: visible;
+    color: #000000;
+}
+/* Remove white background from dropdown and button */
+.dropdown-toggle {
+    background: transparent; /* Transparent background */
+    border: none; /* Remove border */
+    box-shadow: none; /* Remove any shadow */
+    color: #000000; /* Match text color with navbar */
+}
+/* Adjust dropdown menu */
+.dropdown-menu {
+    background: rgba(0, 0, 0, 0.7); /* Semi-transparent dark background */
+    border: none; /* Remove border */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Optional soft shadow */
+    border-radius: 10px; /* Rounded corners */
+}
+.dropdown-menu .dropdown-item {
+    color: #ffffff; /* Match text color */
+    padding: 10px 20px; /* Add spacing */
+    transition: background-color 0.3s ease-in-out;
+}
+.dropdown-menu .dropdown-item:hover {
+    background-color: #80aaff; /* Orange hover effect */
+}
+.search-section {
+    display: flex;
+    justify-content: center; /* Center horizontally */
+    margin-bottom: 60px; /* Add spacing below */
+    margin-top: 30px;
+}
+.search-input {
+    width: 80%; /* Make it smaller than the accordion */
+    max-width: 800px; /* Limit the maximum width */
+    padding: 8px 12px;
+    font-size: 16px;
+    border: 1px solid #6699ff;
+    border-radius: 20px;
+    outline: none;
+    text-align: left; /* Keep text aligned properly */
+    position: relative;
+}
+.search-icon {
+    position: absolute;
+    right: 350px; /* Distance from the right edge of the input */
+    top: 50%; /* Vertically center */
+    transform: translateY(-50%);
+    height: 20px; /* Adjust icon size */
+    pointer-events: none; /* Ensure the icon doesn't block clicks */
+}
+/* Center the dashboard section */
+.dashboard-section {
+    flex: 1; /* Takes up remaining space */
+    display: flex;
+    justify-content: center; /* Center horizontally */
+    align-items: center; /* Center vertically */
+    text-align: center; /* Align text for better readability */
+}
+
+/* Ensure the container is not too wide */
+.dashboard-section .container {
+    max-width: 1500px; /* Adjust width as needed */
+    width: 100%;
+}
+/* Remove the default shadow border */
+.accordion-button:focus,
+.accordion-button:active {
+    box-shadow: none !important; /* Remove shadow */
+    border: none !important; /* Remove border */
+    outline: none !important; /* Remove outline */
+}
+
+/* Change background color on click */
+.accordion-button:not(.collapsed) {
+    background-color: #66b3ff !important; /* Set the background color you prefer */
+    color: #333; /* Adjust text color for better readability */
+}
+.accordion-header-text {
+    font-weight: 550;
+}
+
+.sticky-footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 10px 20px;
+    z-index: 999;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+/* Bottom-left icons container */
+.bottom-left-icons {
+    position: fixed;
+    bottom: 5px;
+    left: 50px;
+    display: flex;
+    gap: 20px;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    z-index: 1000; /* Ensure it's above other elements */
+}
+/* Icon Button Styling */
+.icon-btn {
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    position: relative;
+    display: inline-block;
+    transition: transform 0.2s;
+    border-radius: 50%;
+    background-color: #e6f2ff;
+}
+.icon-btn img {
+    width: 35px;
+    height: 35px;
+    
+}
+.icon-btn:hover {
+    transform: scale(1.1); /* Slight zoom effect on hover */
+}
+/* Tooltip Styling */
+.icon-btn::after {
+    content: attr(data-tooltip);
+    position: absolute;
+    bottom: 50px; /* Position above the icon */
+    left: 50%; /* Center horizontally */
+    transform: translateX(-50%); /* Ensure it's centered */
+    background-color: #333; /* Tooltip background */
+    color: #fff; /* Tooltip text color */
+    padding: 5px 10px; /* Add padding for better readability */
+    border-radius: 5px; /* Rounded corners */
+    opacity: 0; /* Hidden by default */
+    visibility: hidden; /* Hidden by default */
+    white-space: nowrap; /* Prevent text wrapping */
+    font-size: 12px; /* Adjust font size */
+    z-index: 10; /* Ensure it's above other elements */
+    transition: opacity 0.3s, visibility 0.3s; /* Smooth appearance */
+}
+.icon-btn:hover::after {
+    opacity: 1; /* Show on hover */
+    visibility: visible; /* Show on hover */
+}
+.footer-middle {
+    margin-left: 90px;
+}
+.footer-middle a{
+    color: #002b80;
+    text-decoration: none;
+    font-size: 18px;
+    padding: 10px;
+}
+.chatbox {
+    display: flex;
+    align-items: center;
+}
+.chatbox-icon {
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+    cursor: pointer;
+    transition: transform 0.2s;
+    border-radius: 50%;
+    background-color: #e6f2ff;
+    padding: 5px;
+}
+.chatbox-icon:hover {
+    transform: scale(1.1); /* Slight zoom effect on hover */
+}
+/* Responsive Layout */
+/* Ensure proper alignment in responsive views */
+@media (max-width: 992px) {
+    .navbar-nav {
+        flex-direction: column; /* Stack items vertically on small screens */
+        align-items: center;
+    }
+}
+@media (max-width: 768px) {
+    .navbar-nav {
+        gap: 2rem !important; /* Reduce spacing on smaller screens */
+    }
+}
+
+@media (max-width: 768px) {
+    .module-icon {
+        width: 80px;
+        height: 80px;
+    }
+
+    .module-title {
+        font-size: 12px;
+    }
+}
+/* Responsive Fixes */
+@media (max-width: 992px) {
+    .sticky-footer {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .footer-left {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .bottom-left-icons {
+        justify-content: center;
+    }
+
+    .footer-middle {
+        width: 100%;
+        padding-top: 10px;
+    }
+
+    .chatbox {
+        padding-top: 10px;
+    }
+}
+/* Quick Overview Cards */
+.quick-overview-row {
+    padding-top: 10px;
+    padding-bottom: 10px;
+    scrollbar-width: thin;
+    overflow-x: auto;
+}
+.info-card {
+    min-width: 250px;
+    max-width: 250px;
+    flex: 0 0 auto;
+    background-color: #f0f8ff;
+    border: none;
+    border-left: 5px solid #66b3ff;
+    border-radius: 12px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+}
+.info-card:hover {
+    transform: translateY(-5px);
+}
+.info-card .card-body {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.card-title {
+    font-size: 16px;
+    font-weight: 600;
+}
+.card-text {
+    font-size: 14px;
+}
+.trend-up {
+    color: green;
+    font-weight: bold;
+}
+.trend-down {
+    color: red;
+    font-weight: bold;
+}
+
+/* Approval Table Style Enhancements */
+.approval-table {
+    background-color: #ffffff;
+    border-radius: 12px;
+    overflow: hidden;
+    font-size: 14px;
+}
+
+.approval-table thead th {
+    background-color: #e6f2ff;
+    color: #002b80;
+    font-weight: 600;
+    text-transform: uppercase;
+    
+}
+
+.approval-table tbody tr:hover {
+    background-color: #f0f8ff;
+    transition: background-color 0.3s ease;
+}
+
+.approval-table .btn {
+    font-size: 13px;
+    padding: 4px 12px;
+    border-radius: 4px;
+}
+
+.approval-table .badge {
+    font-size: 13px;
+    padding: 4px 12px;
+    border-radius: 4px;
+}
+
+.panel-title {
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: #003366;
+}
+
+.accordion-body .card {
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+.accordion-body .card:hover {
+    transform: scale(1.01);
+}
+.card-body ul li {
+    padding: 6px 0;
+    border-bottom: 1px dashed #ccc;
+  }
+  .card-body ul li:last-child {
+    border-bottom: none;
+  }
+  /* Compact view for Communication Panel notifications */
+.card-body ul li {
+    padding: 4px 0;
+    font-size: 14px;
+    line-height: 1.4;
+    border-bottom: 1px dashed #ddd;
+  }
+  .card-body ul li:last-child {
+    border-bottom: none;
+  }
+  .card-body small.text-muted {
+    font-size: 11px;
+    margin-top: 2px;
+    color: #6c757d;
+  }
+  .card-body {
+    padding: 12px 16px;
+  }
+  .card-header {
+    padding: 10px 16px;
+    font-size: 15px;
+  }
+  #communicationPanel .accordion-body {
+    max-height: 250px;
+    overflow-y: auto;
+    padding: 10px 16px;
+  }
+  #communicationPanel .card {
+    margin-bottom: 10px;
+  }
+  #communicationPanel .card-header {
+    padding: 8px 14px;
+    font-size: 14px;
+  }
+  #communicationPanel .card-body {
+    padding: 10px 14px;
+  }
+
+  /* Limit width of Communication Panel block */
+.communication-inner-container {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+/* Optional compact spacing */
+.card-body ul li {
+    padding: 4px 0;
+    font-size: 14px;
+    line-height: 1.4;
+    border-bottom: 1px dashed #ddd;
+}
+.card-body ul li:last-child {
+    border-bottom: none;
+}
+.card-body small.text-muted {
+    display: block;
+    font-size: 11px;
+    margin-top: 2px;
+    color: #6c757d;
+}
+.card-body canvas {
+    height: 150px !important;
+  }
+  .chart-wrapper {
+    text-align: center;
+    width: 100%;
+    padding: 10px 0;
+  }
+  
+  .chart-wrapper canvas {
+    display: inline-block;
+    max-width: 100%;
+    height: 160px !important;
+  }
+  #employeeDistributionChart {
+    height: 160px !important;
+    max-width: 100%;
+    display: inline-block;
+  }
+  .card-body {
+    padding: 1rem;
+  }
+  .chart-scroll-row {
+    padding-bottom: 10px;
+    scrollbar-width: thin;
+  }
+  
+  .chart-card {
+    min-width: 400px;
+    flex: 0 0 auto;
+  }

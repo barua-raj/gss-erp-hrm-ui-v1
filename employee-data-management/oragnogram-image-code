@@ -1,0 +1,16 @@
+    .organogram-image-container {
+        flex: 0 0 50%; /* Increase width to 35% for better visibility */
+        max-width: 700px; /* Slightly larger image */
+        text-align: center;
+        border-radius: 15px;
+        overflow: hidden;
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+        background: white;
+        padding: 10px; /* Adds padding around the image */
+    }
+
+    .organogram-image-container img {
+        width: 100%;
+        height: auto;
+        border-radius: 10px;
+    }

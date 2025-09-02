@@ -1,0 +1,188 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+
+
+/* Nav bar */
+.navbar .logo {
+    height: 30px;
+}
+.navbar .home-icon {
+    width: 25px; /* Adjust size of the home icon */
+    height: 25px;
+    object-fit: cover;
+    margin-left: 50px; /* Gap between logo and home icon */
+}
+.navbar .back-icon {
+    width: 25px; /* Adjust size of the home icon */
+    height: 25px;
+    object-fit: cover;
+    margin-left: -175px; /* Gap between home and back icon */
+}
+.nav-icon {
+    width: 35px;
+    height: 35px;
+}
+
+.nav-item {
+    position: relative;
+    white-space: nowrap; /* Prevent text wrapping */
+    color: #000000;
+    left: -60px;
+    display: inline-block;
+    cursor: pointer;
+}
+.nav-item img {
+    width: 45px; /* Adjust width as needed */
+    height: 45px; /* Adjust height as needed */
+    object-fit: cover; /* Ensures consistent icon size */
+}
+.nav-item a {
+    display: flex; /* Ensures proper alignment */
+    align-items: center;
+    justify-content: center;
+}
+.user-name {
+    font-size: 15px;
+}
+/* Text styles */
+.nav-item {
+    display: inline-flex;
+    flex-direction: column; /* Stack the icon and text vertically */
+    align-items: center; /* Center align the text below the icon */
+    text-align: center;
+}
+.nav-item .menu-text {
+    position: absolute;
+    top: 100%; /* Position above the icon */
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 5px 10px;
+    background-color: #cccccc; /* Background for text */
+    color: #5c85d6; /* Text color */
+    border-radius: 5px;
+    font-size: 14px;
+    white-space: nowrap;
+    opacity: 0; /* Initially hidden */
+    visibility: hidden;
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+}
+
+/* Show text on hover */
+.nav-item:hover .menu-text {
+    opacity: 1;
+    visibility: visible;
+}
+
+/* form */
+
+    /* Form Container Styling */
+    /* Form Container Styling */
+    .employee-form {
+        background: #f9f9f9;
+        border-radius: 12px;
+        padding: 30px;
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    }
+
+.photo-upload {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    border: 2px dashed #007bff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 10px auto; /* Center and add spacing below */
+    cursor: pointer;
+    left: 20px;
+}
+.photo-icon {
+    width: 60px;
+    height: 60px;
+    opacity: 0.7;
+    transition: opacity 0.3s ease;
+}
+
+.photo-upload:hover .photo-icon {
+    opacity: 1;
+}
+    /* Input Fields */
+    .form-control,
+    .form-select {
+        border: 1px solid #ccc;
+        border-radius: 8px;
+        padding: 8px;
+        font-size: 0.85rem;
+        transition: all 0.3s ease;
+    }
+
+    .form-control:focus,
+    .form-select:focus {
+        border-color: #007bff;
+        box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+    }
+
+    /* Labels */
+    .form-label {
+        font-weight: bold;
+        color: #555;
+        margin-bottom: 8px;
+        font-size: 0.85rem;
+        display: block;
+    }
+
+    /* Textarea */
+    textarea.form-control {
+        resize: none;
+    }
+
+    /* Buttons */
+    .btn-primary {
+        background: #5c85d6;
+        border: none;
+        border-radius: 8px;
+        color: #fff;
+        padding: 8px 16px;
+        font-size: 0.85rem;
+        font-weight: bold;
+        transition: background 0.3s ease;
+        margin-top: 20px;
+    }
+
+
+    .btn-primary:hover {
+        border: 0px solid #0814bf;
+    }
+
+    /* Adjust Columns for Four Items in a Row */
+    .row .col-md-4 {
+        flex: 0 0 24%;
+        max-width: 24%;
+        margin-bottom: 20px; /* Add spacing between rows */
+    }
+
+    /* Responsive Design */
+    @media (max-width: 768px) {
+        .employee-form {
+            padding: 20px;
+        }
+
+        .form-control,
+        .form-select {
+            font-size: 0.8rem;
+        }
+
+        .btn-primary {
+            font-size: 0.8rem;
+            padding: 6px 12px;
+        }
+
+        .row .col-md-4 {
+            flex: 0 0 48%;
+            max-width: 48%;
+        }
+    }
